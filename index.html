@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>+Activo · Muévete en casa, a tu ritmo</title>
+  <meta name="description" content="Rutinas guiadas de 5 a 10 minutos, respiraciones y relajaciones para toda la familia. Gratis, sin cuenta y sin anuncios en la app.">
+  <meta name="theme-color" content="#ff7f3f">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="+Activo · Muévete en casa, a tu ritmo">
+  <meta property="og:description" content="Rutinas cortas y guiadas, para hacer en la sala y con una silla. Gratis y sin cuenta.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://gerardohmx.github.io/mas-activo/">
+  <meta property="og:url" content="https://gerardohmx.github.io/mas-activo/">
+  <meta property="og:image" content="https://gerardohmx.github.io/mas-activo/og.jpg">
+  <meta name="twitter:image" content="https://gerardohmx.github.io/mas-activo/og.jpg">
+  <script>
+    (() => {
+      const pedido = new URLSearchParams(location.search).get('lang');
+      let guardado; try { guardado = localStorage.getItem('mas-activo:idioma'); } catch {}
+      const lang = pedido || guardado || (/^en\b/i.test(navigator.language) ? 'en' : 'es');
+      document.documentElement.lang = lang === 'en' ? 'en' : 'es';
+      // Si algo falla, la página se muestra igual, en español.
+      setTimeout(() => { document.documentElement.dataset.listo = ''; }, 3000);
+    })();
+  </script>
+  <link rel="icon" type="image/png" href="./icono-192.png">
+  <link rel="apple-touch-icon" href="./icono-180.png">
+  <script type="module" crossorigin src="./assets/index-9vqCF_Aw.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DfBZyG0k.css">
+</head>
+<body>
+  <a class="saltar" href="#minuto">Saltar al contenido</a>
+
+  <header class="nav">
+    <a class="marca" href="#inicio" data-igual>+Activo</a>
+    <nav aria-label="Secciones">
+      <a href="#minuto">Prueba</a><a href="#rutina">Rutinas</a><a href="#calma">Calma</a><a href="#semana">Avance</a><a href="#preguntas">Preguntas</a>
+    </nav>
+    <div class="idiomas" role="group" aria-label="Idioma / Language" data-igual>
+      <button type="button" data-idioma="es" lang="es" aria-label="Español">ES</button>
+      <button type="button" data-idioma="en" lang="en" aria-label="English">EN</button>
+    </div>
+    <button class="btn claro chico" type="button" data-compartir aria-label="Compartir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 13v7h14v-7"/></svg><span>Compartir</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" data-modo="fuerza">
+      <div class="hero-texto">
+        <h1><span>Hoy quiero</span> <strong id="palabra" aria-live="polite">+fuerza</strong></h1>
+        <p id="frase" class="entrada">Con Dev, en tu sala y con una silla.</p>
+        <div class="modos" role="group" aria-label="¿Qué quieres hoy?">
+          <button type="button" data-modo="fuerza" aria-pressed="true">+fuerza</button>
+          <button type="button" data-modo="bajo-impacto" aria-pressed="false">+energía</button>
+          <button type="button" data-modo="yoga" aria-pressed="false">+movilidad</button>
+          <button type="button" data-modo="calma" aria-pressed="false">+calma</button>
+        </div>
+        <div class="acciones">
+          <a class="btn negro" href="#minuto" data-app>Prueba un minuto</a>
+          <p class="pronto" data-pronto>La app llega muy pronto. Gratis.</p>
+        </div>
+      </div>
+      <div class="escena" id="heroEscena" aria-hidden="true"></div>
+    </section>
+
+    <section class="minuto" id="minuto" data-estado="listo" aria-labelledby="t-minuto">
+      <div class="minuto-texto">
+        <h2 id="t-minuto">Un minuto contigo</h2>
+        <p class="entrada" id="minutoFrase">Tres ejercicios de pie, 15 segundos cada uno. Aelin los hace contigo.</p>
+        <p class="reloj" id="minutoReloj" aria-hidden="true">1:00</p>
+        <div class="pasos" id="minutoPasos" aria-hidden="true"></div>
+        <div class="acciones">
+          <button class="btn negro" type="button" id="minutoBoton">Empezar</button>
+          <button class="btn claro" type="button" id="minutoSalir" hidden>Terminar</button>
+        </div>
+        <p class="nota">Deja espacio a los lados. Detente si sientes dolor en el pecho, mareo o falta de aire inusual.</p>
+        <p class="oculto" role="status" id="minutoAviso"></p>
+      </div>
+      <div class="escena" id="minutoEscena" aria-hidden="true"></div>
+    </section>
+
+    <section class="rutina" id="rutina" aria-labelledby="t-rutina">
+      <div class="rutina-controles">
+        <h2 id="t-rutina">Arma tu rutina</h2>
+        <p class="entrada">Cambia las opciones y mira cómo se ajusta. Son las rutinas reales de la app.</p>
+        <div class="opciones" id="opciones"></div>
+      </div>
+      <div class="rutina-lista">
+        <p class="resumen" id="rutinaResumen" role="status"></p>
+        <ol id="rutinaEjercicios"></ol>
+      </div>
+    </section>
+
+    <section class="calma" id="calma" aria-labelledby="t-calma">
+      <div class="calma-texto">
+        <h2 id="t-calma">Respira conmigo</h2>
+        <p class="entrada">Inhala 4 segundos y exhala 6. Tres veces bastan para probar.</p>
+        <ul id="calmaLista"></ul>
+      </div>
+      <button class="globo" type="button" id="globo" aria-describedby="globoAyuda">
+        <span class="globo-aire" aria-hidden="true"></span>
+        <span class="globo-texto"><b id="globoPalabra">Empezar</b><i id="globoCuenta"></i></span>
+      </button>
+      <p class="oculto" id="globoAyuda">Guía de respiración de medio minuto. Si te mareas, respira normal.</p>
+      <p class="oculto" role="status" id="globoAviso"></p>
+    </section>
+
+    <section class="semana" id="semana" aria-labelledby="t-semana">
+      <div class="semana-texto">
+        <h2 id="t-semana">Tres días. Los que tú quieras.</h2>
+        <p class="entrada">Toca los días que te moverías esta semana.</p>
+        <div class="dias" id="dias" role="group" aria-label="Días de la semana"></div>
+        <p class="resumen" id="semanaFrase" role="status"></p>
+        <p>Tú eliges la meta: 2, 3, 5 o 7 días. Si una semana va a medias, tu racha no se rompe hasta que termina.</p>
+      </div>
+      <figure>
+        <div class="marco"><img id="semanaImagen" width="1080" height="1080" alt=""></div>
+        <figcaption>Así queda la imagen para compartir. La app la crea en tu dispositivo.</figcaption>
+      </figure>
+    </section>
+
+    <section class="ceros" aria-labelledby="t-ceros">
+      <h2 id="t-ceros">Lo que no vas a encontrar</h2>
+      <dl>
+        <div><dt>0</dt><dd>pesos. Es gratis, completa.</dd></div>
+        <div><dt>0</dt><dd>cuentas ni contraseñas. Basta un apodo.</dd></div>
+        <div><dt>0</dt><dd>anuncios dentro de la app.</dd></div>
+        <div><dt>0</dt><dd>datos de tu avance en nuestros servidores. Se quedan en tu dispositivo.</dd></div>
+      </dl>
+      <p class="entrada">Sí hay letra grande, voz que te guía, español e inglés, modo oscuro y uso sin internet.</p>
+    </section>
+
+    <section class="instalar" id="instalar" aria-labelledby="t-instalar">
+      <h2 id="t-instalar">Se instala sin tienda de apps</h2>
+      <div class="opcion" id="aparatos" role="group" aria-label="Tu dispositivo"></div>
+      <ol id="instalarPasos" aria-live="polite"></ol>
+    </section>
+
+    <section class="preguntas" id="preguntas" aria-labelledby="t-preguntas">
+      <h2 id="t-preguntas">Preguntas</h2>
+      <div>
+        <details><summary>¿Para quién es?</summary><p>Para toda la familia. Hay tres ritmos (suave, medio y activo) y rutinas de yoga que se hacen en una silla. Quien sea menor de edad debe usarla con una persona adulta.</p></details>
+        <details><summary>¿Necesito equipo?</summary><p>No. Para fuerza y yoga usas una silla estable, sin ruedas y apoyada contra la pared. Las rutinas de bajo impacto se hacen de pie, sin silla.</p></details>
+        <details><summary>¿Sustituye a un médico o entrenador?</summary><p>No. No da consejo médico ni diagnostica. Si tienes una lesión, una enfermedad o estás en el embarazo, consulta antes a un profesional de la salud.</p></details>
+        <details><summary>¿Qué pasa si cambio de teléfono?</summary><p>Tu avance vive solo en tu dispositivo, así que por ahora no pasa al nuevo. Tampoco se recupera si borras los datos del navegador.</p></details>
+        <details><summary>¿Quiénes son Dev y Aelin?</summary><p>Los personajes que te muestran cada ejercicio. Dev guía las rutinas de fuerza; Aelin, las de bajo impacto, el yoga en silla y la calma.</p></details>
+      </div>
+    </section>
+
+    <section class="cierre" id="compartir" aria-labelledby="t-cierre">
+      <h2 id="t-cierre">Muévete con alguien</h2>
+      <p class="entrada">Manda la página a quien quieras a tu lado, aunque esté lejos.</p>
+      <div class="redes" data-redes></div>
+      <div class="pareja" aria-hidden="true">
+        <img src="./media/bienvenida/dev-frente.webp" alt="" loading="lazy">
+        <img src="./media/bienvenida/aelin-celebra.webp" alt="" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span>+Activo, un proyecto de <a href="https://tuwebapp.es/" target="_blank" rel="noopener" data-igual>Tu web a precio de estudiante</a></span>
+    <a href="./legal/#aviso">Aviso legal</a><a href="./legal/#privacidad">Privacidad</a><a href="./legal/#cookies">Cookies</a>
+  </footer>
+
+  <!-- Menú de compartir, para navegadores sin menú propio -->
+  <dialog id="hoja" aria-labelledby="t-hoja">
+    <div class="hoja-cabeza"><h2 id="t-hoja">Compartir</h2><button class="btn claro chico" type="button" data-cerrar>Cerrar</button></div>
+    <div class="redes" data-redes></div>
+  </dialog>
+  <div class="aviso" id="aviso" role="status"></div>
+
+  <!-- Widgets de Lienzo Web: promoción, café y botón «Opinar» -->
+  <script src="https://tuwebapp.es/widget/v1.js" data-theme="glass" data-feedback="on" data-site="mas-activo" defer></script>
+</body>
+</html>
