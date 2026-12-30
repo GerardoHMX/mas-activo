@@ -1,7 +1,24 @@
 # +Activo
 
-Página de presentación de +Activo: rutinas cortas y guiadas para moverte en casa.
+Página de presentación de **+Activo**, una app gratuita con rutinas cortas y guiadas para que toda la familia se mueva en casa, a su ritmo.
 
-**Visita la página:** https://gerardohmx.github.io/mas-activo/
+**[Visita la página](https://gerardohmx.github.io/mas-activo/)** · [English](https://gerardohmx.github.io/mas-activo/?lang=en)
 
-Este repositorio solo contiene la página publicada.
+![Cuatro partes de la página: fuerza con Dev, movilidad con Aelin, respiración y meta de la semana](docs/pagina.webp)
+
+## Qué puedes probar
+
+- Un minuto de ejercicio guiado por Aelin.
+- Las rutinas de fuerza, bajo impacto y yoga en silla, según tu tiempo y tu ritmo.
+- Una respiración de medio minuto.
+- La meta de la semana y la imagen para compartir.
+
+La página está en español e inglés, no usa cookies y no pide crear una cuenta. La app llega muy pronto.
+
++Activo no da consejo médico ni sustituye a profesionales de la salud.
+
+## Sobre este repositorio
+
+Contiene solo la página ya compilada, que se sirve con GitHub Pages.
+
+Un proyecto de [Tu web a precio de estudiante](https://tuwebapp.es/).
