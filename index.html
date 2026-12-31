@@ -27,8 +27,8 @@
   </script>
   <link rel="icon" type="image/png" href="./icono-192.png">
   <link rel="apple-touch-icon" href="./icono-180.png">
-  <script type="module" crossorigin src="./assets/index-9vqCF_Aw.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DfBZyG0k.css">
+  <script type="module" crossorigin src="./assets/index-4aDXp__X.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DXAUGslU.css">
 </head>
 <body>
   <a class="saltar" href="#minuto">Saltar al contenido</a>
@@ -36,11 +36,15 @@
   <header class="nav">
     <a class="marca" href="#inicio" data-igual>+Activo</a>
     <nav aria-label="Secciones">
-      <a href="#minuto">Prueba</a><a href="#rutina">Rutinas</a><a href="#calma">Calma</a><a href="#semana">Avance</a><a href="#preguntas">Preguntas</a>
+      <a href="#minuto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Prueba</a>
+      <a href="#rutina"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6M6.5 6v12M17.5 6v12M21 9v6M6.5 12h11"/></svg>Rutinas</a>
+      <a href="#calma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Calma</a>
+      <a href="#semana"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 6 5 6 11a6 6 0 0 1-12 0c0-3 2-4 2-6 2 1 3 2 3 4 1-3 1-6 1-9z"/></svg>Avance</a>
+      <a href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 16v4h14v-4"/></svg>Instalar</a>
     </nav>
     <div class="idiomas" role="group" aria-label="Idioma / Language" data-igual>
-      <button type="button" data-idioma="es" lang="es" aria-label="Español">ES</button>
-      <button type="button" data-idioma="en" lang="en" aria-label="English">EN</button>
+      <button type="button" data-idioma="es" lang="es" aria-label="ES, español">ES</button>
+      <button type="button" data-idioma="en" lang="en" aria-label="EN, English">EN</button>
     </div>
     <button class="btn claro chico" type="button" data-compartir aria-label="Compartir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 13v7h14v-7"/></svg><span>Compartir</span></button>
   </header>
@@ -57,8 +61,8 @@
           <button type="button" data-modo="calma" aria-pressed="false">+calma</button>
         </div>
         <div class="acciones">
-          <a class="btn negro" href="#minuto" data-app>Prueba un minuto</a>
-          <p class="pronto" data-pronto>La app llega muy pronto. Gratis.</p>
+          <a class="btn negro" href="./app/" data-app>Abrir la app</a>
+          <a class="btn claro" href="#minuto">Prueba un minuto</a>
         </div>
       </div>
       <div class="escena" id="heroEscena" aria-hidden="true"></div>
@@ -133,6 +137,12 @@
 
     <section class="instalar" id="instalar" aria-labelledby="t-instalar">
       <h2 id="t-instalar">Se instala sin tienda de apps</h2>
+      <p class="entrada">Pruébala en el navegador o llévala a tu pantalla de inicio. Es gratis.</p>
+      <div class="acciones">
+        <a class="btn negro" href="./app/?instalar" data-app="instalar">Instalar la app</a>
+        <a class="btn contorno" href="./app/" data-app>Probar sin instalar</a>
+      </div>
+      <h3>Si prefieres hacerlo a mano</h3>
       <div class="opcion" id="aparatos" role="group" aria-label="Tu dispositivo"></div>
       <ol id="instalarPasos" aria-live="polite"></ol>
     </section>

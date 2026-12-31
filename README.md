@@ -13,12 +13,12 @@ Página de presentación de **+Activo**, una app gratuita con rutinas cortas y g
 - Una respiración de medio minuto.
 - La meta de la semana y la imagen para compartir.
 
-La página está en español e inglés, no usa cookies y no pide crear una cuenta. La app llega muy pronto.
+La página está en español e inglés, no usa cookies y no pide crear una cuenta. La app se abre en https://gerardohmx.github.io/mas-activo/app/ y se puede instalar en el teléfono.
 
 +Activo no da consejo médico ni sustituye a profesionales de la salud.
 
 ## Sobre este repositorio
 
-Contiene solo la página ya compilada, que se sirve con GitHub Pages.
+Contiene la página y la app ya compiladas, que se sirven con GitHub Pages.
 
 Un proyecto de [Tu web a precio de estudiante](https://tuwebapp.es/).
